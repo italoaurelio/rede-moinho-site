@@ -368,11 +368,18 @@ html[data-theme="dark"] .btn-outline {
 
 .hero-emblem {
   width: 270px;
+  cursor: pointer;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
 }
 
 .hero-windmill-svg {
   width: 100%;
   height: auto;
+}
+
+.hero-emblem.is-js-driven .rm-rotor-spin {
+  animation: none;
 }
 
 .hero-title {

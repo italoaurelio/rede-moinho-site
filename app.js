@@ -461,4 +461,78 @@
       feedback.textContent = "Resumo pronto para envio pelo WhatsApp ou e-mail.";
     }
   });
+
+  // --- Hero Windmill Physics Easter Egg ---
+  const heroEmblem = document.querySelector(".hero-emblem");
+  const heroRotors = [
+    document.getElementById("hero-l-Mask-Rotor-Cutouts"),
+    document.getElementById("hero-l-Pas-do-Moinho"),
+    document.getElementById("hero-d-Mask-Rotor-Cutouts"),
+    document.getElementById("hero-d-Pas-do-Moinho")
+  ].filter(Boolean);
+
+  const reducedMotionQuery = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)");
+  if (heroEmblem && heroRotors.length === 4 && !(reducedMotionQuery && reducedMotionQuery.matches)) {
+    const BASE_SPEED = 360 / 22;
+    let angle = 0;
+    let drive = 0;
+    let extraVel = 0;
+    let lastTime = performance.now();
+    let rafId = null;
+
+    heroEmblem.classList.add("is-js-driven");
+
+    function boostWindmill() {
+      drive = Math.min(drive + 580, 1300);
+    }
+
+    window.rmBoostWindmill = boostWindmill;
+    heroEmblem.addEventListener("click", boostWindmill);
+
+    function tickWindmill(now) {
+      const dt = Math.min((now - lastTime) / 1000, 0.05);
+      lastTime = now;
+
+      drive *= Math.exp(-3.2 * dt);
+      if (drive > extraVel) {
+        extraVel += (drive - extraVel) * (1 - Math.exp(-11.0 * dt));
+      } else {
+        extraVel *= Math.exp(-0.85 * dt);
+      }
+
+      if (extraVel < 0.05 && drive < 0.05) {
+        extraVel = 0;
+        drive = 0;
+      }
+
+      angle = (angle + (BASE_SPEED + extraVel) * dt) % 360;
+      const transformValue = `rotate(${angle.toFixed(3)}deg)`;
+      for (let i = 0; i < heroRotors.length; i++) {
+        heroRotors[i].style.transform = transformValue;
+      }
+
+      rafId = window.requestAnimationFrame(tickWindmill);
+    }
+
+    document.addEventListener("visibilitychange", () => {
+      if (!document.hidden) {
+        lastTime = performance.now();
+      }
+    });
+
+    if (reducedMotionQuery && reducedMotionQuery.addEventListener) {
+      reducedMotionQuery.addEventListener("change", (ev) => {
+        if (ev.matches && rafId !== null) {
+          window.cancelAnimationFrame(rafId);
+          rafId = null;
+          heroEmblem.classList.remove("is-js-driven");
+          for (let i = 0; i < heroRotors.length; i++) {
+            heroRotors[i].style.transform = "";
+          }
+        }
+      });
+    }
+
+    rafId = window.requestAnimationFrame(tickWindmill);
+  }
 })();
