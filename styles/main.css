@@ -349,16 +349,14 @@ html[data-theme="dark"] .btn-outline {
 /* --- Hero Natural (Zero Card / Integrated Animated Emblem) --- */
 
 .hero-section {
-  padding: 52px 0 56px;
+  padding: 64px 0 60px;
 }
 
-.hero-status-line {
-  display: flex;
+.service-status-line {
+  display: inline-flex;
   align-items: center;
   gap: 10px;
-  margin-bottom: 24px;
-  padding-bottom: 14px;
-  border-bottom: 1px solid var(--rm-border);
+  margin-bottom: 14px;
 }
 
 .hero-lockup {
@@ -1706,7 +1704,7 @@ html[data-theme="dark"] .footer-windmill-bg {
   }
 
   .hero-section {
-    padding: 32px 0 40px;
+    padding: 36px 0 42px;
   }
 
   .hero-lockup {

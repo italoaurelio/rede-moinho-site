@@ -103,6 +103,8 @@
 
     const frame = el("div", "shot-stage");
     const mainImg = document.createElement("img");
+    mainImg.loading = "lazy";
+    mainImg.decoding = "async";
     const shots = p.screenshots || [];
     if (shots[0]) {
       mainImg.src = shots[0].src;
@@ -122,6 +124,8 @@
         tBtn.className = "shot-thumb" + (sIdx === 0 ? " is-active" : "");
         tBtn.setAttribute("aria-label", `Ver tela ${sIdx + 1}: ${shot.caption}`);
         const tImg = document.createElement("img");
+        tImg.loading = "lazy";
+        tImg.decoding = "async";
         tImg.src = shot.src;
         tImg.alt = "";
         tBtn.appendChild(tImg);
@@ -200,6 +204,8 @@
     if (p.thumbnail) {
       const stage = el("div", "mini-shot-stage");
       const img = document.createElement("img");
+      img.loading = "lazy";
+      img.decoding = "async";
       img.src = p.thumbnail;
       img.alt = `${p.name} — ${p.client}`;
       stage.appendChild(img);
@@ -225,7 +231,9 @@
     body.appendChild(kpiBar);
 
     const foot = el("div", "mini-case-foot");
-    foot.appendChild(el("span", "mono-meta", (p.stack || []).slice(0, 3).join(" · ")));
+    const stackMeta = el("span", "mono-meta", (p.stack || []).slice(0, 3).join(" · "));
+    stackMeta.setAttribute("translate", "no");
+    foot.appendChild(stackMeta);
     const btn = el("button", "btn btn-outline btn-mono btn-xs", "ABRIR DOSSIÊ");
     btn.type = "button";
     btn.addEventListener("click", () => openCaseModal(p.id));

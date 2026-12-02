@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://rede-moinho-site.vercel.app/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://rede-moinho-site.vercel.app/assets/og-card.png</image:loc>
+      <image:title>Rede Moinho — Processos que giram sozinhos.</image:title>
+      <image:caption>Software sob medida, engenharia de dados e automação em produção para PMEs.</image:caption>
+    </image:image>
+  </url>
+</urlset>

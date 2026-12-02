@@ -183,7 +183,7 @@ window.RM_PROJECTS = [
     stack: ["Laravel 12", "Next.js", "MySQL", "Tailwind", "Cypress"],
     thumbnail: "assets/media/shots/iscas-dashboard.jpg",
     screenshots: [
-      { src: "assets/media/shots/iscas-dashboard.jpg", caption: "Dashboard do módulo de iscas com alertas e localização" },
+      { src: "assets/media/shots/iscas-dashboard.jpg", caption: "Painel do módulo de iscas com alertas e localização" },
       { src: "assets/media/shots/sistema-ger-dashboard.jpg", caption: "Visão gerencial de indicadores e operação interna" },
       { src: "assets/media/shots/sistema-menu.jpg", caption: "Portal unificado de módulos operacionais" }
     ],
