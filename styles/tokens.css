@@ -1,0 +1,204 @@
+/* ==========================================================================
+   Rede Moinho — Design Tokens (CSS Custom Properties v2.0)
+   Direção: Editorial Suíço / Caderno de Oficina (Artesanal-Tech)
+   Tema padrão: Light Mode Quente (#FAF9F6) + Dark Mode (#121215)
+   ========================================================================== */
+
+:root {
+  color-scheme: light;
+
+  /* --- Brand Core --- */
+  --rm-graphite: #18181B;
+  --rm-terracotta: #D95D39;
+  --rm-terracotta-text: #B84524;     /* WCAG AA 5.09:1 em #FAF9F6 */
+  --rm-terracotta-cta: #C44B27;      /* WCAG AA 4.79:1 com #FFFFFF */
+  --rm-terracotta-hover: #A83D1E;
+  --rm-terracotta-soft: #FDF1EC;
+
+  --rm-moss: #2E6F5E;                /* Verde Musgo — eficiência e fluxo ativo */
+  --rm-moss-hover: #23594B;
+  --rm-moss-soft: #EDF5F2;
+
+  /* --- Warm Neutrals (Light Primary) --- */
+  --rm-canvas: #FAF9F6;              /* Papel Quente */
+  --rm-surface: #F3F0EA;             /* Linho */
+  --rm-surface-elevated: #FFFFFF;    /* Folha / Prancha */
+  --rm-border: #E6E1D6;              /* Areia */
+  --rm-border-strong: #D3CCC0;       /* Pedra */
+
+  --rm-text-primary: #18181B;
+  --rm-text-secondary: #3F3F46;
+  --rm-text-muted: #65635C;          /* WCAG AA 5.71:1 em #FAF9F6 */
+
+  /* --- Semantic UI Tokens --- */
+  --rm-bg: #FAF9F6;
+  --rm-bg-subtle: #F3F0EA;
+  --rm-bg-card: #FFFFFF;
+  --rm-fg: #18181B;
+  --rm-fg-secondary: #3F3F46;
+  --rm-fg-muted: #65635C;
+
+  --rm-brand: #D95D39;
+  --rm-brand-cta: #C44B27;
+  --rm-brand-cta-hover: #A83D1E;
+  --rm-brand-text: #B84524;
+  --rm-brand-soft: #FDF1EC;
+  --rm-brand-on: #FFFFFF;
+
+  --rm-accent: #2E6F5E;
+  --rm-accent-hover: #23594B;
+  --rm-accent-soft: #EDF5F2;
+  --rm-accent-on: #FFFFFF;
+
+  --rm-success: #2E6F5E;
+  --rm-success-soft: #EDF5F2;
+  --rm-warning: #B87814;
+  --rm-warning-soft: #FEF6E7;
+  --rm-danger: #C0392B;
+  --rm-danger-soft: #FDECEB;
+  --rm-info: #2B6488;
+  --rm-info-soft: #ECF4F9;
+
+  --rm-focus-ring: rgba(217, 93, 57, 0.35);
+
+  /* --- Typography (Anti-AI Default Stack) --- */
+  --rm-font-display: 'Plus Jakarta Sans', 'Avenir Next', -apple-system, sans-serif;
+  --rm-font-sans: 'Instrument Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --rm-font-editorial: 'Newsreader', Georgia, 'Times New Roman', serif;
+  --rm-font-mono: 'IBM Plex Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  --rm-text-xs: 0.75rem;      /* 12px */
+  --rm-text-sm: 0.875rem;     /* 14px */
+  --rm-text-base: 1rem;       /* 16px */
+  --rm-text-lg: 1.125rem;     /* 18px */
+  --rm-text-xl: 1.25rem;      /* 20px */
+  --rm-text-2xl: 1.5rem;      /* 24px */
+  --rm-text-3xl: 2rem;        /* 32px */
+  --rm-text-4xl: 2.5rem;      /* 40px */
+  --rm-text-5xl: 3.5rem;      /* 56px */
+
+  /* --- Spacing Scale (Base 4px) --- */
+  --rm-space-1: 0.25rem;
+  --rm-space-2: 0.5rem;
+  --rm-space-3: 0.75rem;
+  --rm-space-4: 1rem;
+  --rm-space-5: 1.25rem;
+  --rm-space-6: 1.5rem;
+  --rm-space-8: 2rem;
+  --rm-space-10: 2.5rem;
+  --rm-space-12: 3rem;
+  --rm-space-16: 4rem;
+  --rm-space-24: 6rem;
+
+  /* --- Editorial Grid & Rules --- */
+  --rm-grid-rail: 248px;
+  --rm-rule: 1px solid var(--rm-border);
+  --rm-rule-strong: 1px solid var(--rm-border-strong);
+
+  /* --- Radii (Secos / Arquitetônicos — proibido bolha de IA) --- */
+  --rm-radius-none: 0px;
+  --rm-radius-xs: 2px;
+  --rm-radius-sm: 4px;
+  --rm-radius-md: 6px;
+  --rm-radius-full: 9999px; /* Exclusivo para pontos geométricos / eixo do moinho */
+
+  /* --- Motion (Inércia Mecânica do Moinho — sem bounce) --- */
+  --rm-ease-mechanical: cubic-bezier(0.22, 1, 0.36, 1);
+  --rm-duration-fast: 140ms;
+  --rm-duration-base: 260ms;
+
+  /* --- Elevation (Preferir filete 1px; sombra apenas em overlays reais) --- */
+  --rm-shadow-overlay: 0 8px 24px rgba(24, 24, 27, 0.08);
+}
+
+/* --- Explicit Dark Mode ([data-theme="dark"] or .dark) --- */
+[data-theme="dark"],
+.dark {
+  color-scheme: dark;
+
+  --rm-canvas: #121215;
+  --rm-surface: #1A1A1F;
+  --rm-surface-elevated: #222229;
+  --rm-border: #2D2D35;
+  --rm-border-strong: #3E3E48;
+
+  --rm-text-primary: #F4F4F5;
+  --rm-text-secondary: #C8C6BE;
+  --rm-text-muted: #96938A;
+
+  --rm-bg: #121215;
+  --rm-bg-subtle: #1A1A1F;
+  --rm-bg-card: #222229;
+  --rm-fg: #F4F4F5;
+  --rm-fg-secondary: #C8C6BE;
+  --rm-fg-muted: #96938A;
+
+  --rm-brand: #E26D4B;
+  --rm-brand-cta: #D95D39;
+  --rm-brand-cta-hover: #E26D4B;
+  --rm-brand-text: #E88263;
+  --rm-brand-soft: rgba(217, 93, 57, 0.14);
+  --rm-brand-on: #FFFFFF;
+
+  --rm-accent: #4DB398;
+  --rm-accent-hover: #62C2A8;
+  --rm-accent-soft: rgba(77, 179, 152, 0.14);
+  --rm-accent-on: #0E1F1A;
+
+  --rm-success: #4DB398;
+  --rm-success-soft: rgba(77, 179, 152, 0.14);
+  --rm-warning: #E5A93B;
+  --rm-warning-soft: rgba(229, 169, 59, 0.14);
+  --rm-danger: #E8685A;
+  --rm-danger-soft: rgba(232, 104, 90, 0.14);
+  --rm-info: #5BA4CF;
+  --rm-info-soft: rgba(91, 164, 207, 0.14);
+
+  --rm-focus-ring: rgba(226, 109, 75, 0.42);
+  --rm-shadow-overlay: 0 12px 32px rgba(0, 0, 0, 0.50);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+
+    --rm-canvas: #121215;
+    --rm-surface: #1A1A1F;
+    --rm-surface-elevated: #222229;
+    --rm-border: #2D2D35;
+    --rm-border-strong: #3E3E48;
+
+    --rm-text-primary: #F4F4F5;
+    --rm-text-secondary: #C8C6BE;
+    --rm-text-muted: #96938A;
+
+    --rm-bg: #121215;
+    --rm-bg-subtle: #1A1A1F;
+    --rm-bg-card: #222229;
+    --rm-fg: #F4F4F5;
+    --rm-fg-secondary: #C8C6BE;
+    --rm-fg-muted: #96938A;
+
+    --rm-brand: #E26D4B;
+    --rm-brand-cta: #D95D39;
+    --rm-brand-cta-hover: #E26D4B;
+    --rm-brand-text: #E88263;
+    --rm-brand-soft: rgba(217, 93, 57, 0.14);
+
+    --rm-accent: #4DB398;
+    --rm-accent-hover: #62C2A8;
+    --rm-accent-soft: rgba(77, 179, 152, 0.14);
+    --rm-accent-on: #0E1F1A;
+
+    --rm-success: #4DB398;
+    --rm-success-soft: rgba(77, 179, 152, 0.14);
+    --rm-warning: #E5A93B;
+    --rm-warning-soft: rgba(229, 169, 59, 0.14);
+    --rm-danger: #E8685A;
+    --rm-danger-soft: rgba(232, 104, 90, 0.14);
+    --rm-info: #5BA4CF;
+    --rm-info-soft: rgba(91, 164, 207, 0.14);
+
+    --rm-focus-ring: rgba(226, 109, 75, 0.42);
+  }
+}

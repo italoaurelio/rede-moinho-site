@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#D95D39"/>
+  <g transform="translate(2.774 0.876) scale(0.17275)">
+    <g xmlns="http://www.w3.org/2000/svg" id="Simbolo">
+      <g id="Torre-e-Base">
+        <g id="Blocos-Mosaico">
+          <path id="Bloco-1" d="M 175.132 222.252 L 186.182 222.252 L 186.182 233.302 L 175.132 233.302 Z" fill="#FFFFFF" />
+          <path id="Bloco-2" d="M 186.182 233.302 L 197.232 233.302 L 197.232 244.352 L 186.182 244.352 Z" fill="#FFFFFF" />
+          <path id="Bloco-3" d="M 197.232 222.252 L 208.282 222.252 L 208.282 233.302 L 197.232 233.302 Z" fill="#FFFFFF" />
+          <path id="Bloco-4" d="M 197.232 244.352 L 208.282 244.352 L 208.282 255.402 L 197.232 255.402 Z" fill="#FFFFFF" />
+        </g>
+        <path id="Porta" d="M 175.132 311.502 L 175.132 265.602 L 200.632 265.602 L 200.632 311.502 Z" fill="#FFFFFF" />
+        <path id="Parede-1" d="M 107.132 311.502 L 112.965 242.855" fill="none" stroke="#FFFFFF" stroke-width="3.40" stroke-linecap="round" stroke-linejoin="round" />
+        <path id="Parede-2" d="M 231.232 311.502 L 224.397 231.064" fill="none" stroke="#FFFFFF" stroke-width="3.40" stroke-linecap="round" stroke-linejoin="round" />
+        <path id="Parede-3" d="M 220.734 187.953 L 220.182 181.452" fill="none" stroke="#FFFFFF" stroke-width="3.40" stroke-linecap="round" stroke-linejoin="round" />
+        <path id="Chao-e-Grama" d="M 75.682 311.502 L 135.182 311.502 L 132.632 291.952 L 142.832 302.152 L 148.782 279.202 L 154.732 303.002 L 163.657 294.502 L 164.932 311.502 L 262.682 311.502" fill="none" stroke="#FFFFFF" stroke-width="3.40" stroke-linecap="round" stroke-linejoin="round" />
+      </g>
+      <path id="Telhado" d="M 225.282 172.102 L 226.642 173.823 L 227.662 175.417 L 228.342 176.883 L 228.682 178.222 L 228.682 179.433 L 228.342 180.517 L 227.662 181.473 L 226.642 182.302 L 225.282 183.003 L 223.582 183.577 L 214.711 183.577 L 204.156 175.908 L 181.999 159.810 C 182.237 158.847 182.357 157.838 182.357 156.802 C 182.357 154.302 181.661 151.966 180.440 149.983 L 193.255 132.344 Z M 156.365 153.794 C 156.127 154.756 156.007 155.765 156.007 156.802 C 156.007 159.301 156.703 161.638 157.924 163.620 L 143.425 183.577 L 138.791 183.577 L 123.601 172.540 L 115.582 183.577 L 114.782 183.577 L 113.082 183.003 L 111.722 182.302 L 110.702 181.473 L 110.022 180.517 L 109.682 179.433 L 109.682 178.222 L 110.022 176.883 L 110.702 175.417 L 111.722 173.823 L 113.082 172.102 L 138.365 140.716 Z M 197.358 183.577 L 156.033 183.577 L 166.174 169.618 C 167.137 169.857 168.145 169.977 169.182 169.977 C 171.681 169.977 174.018 169.281 176.000 168.059 Z M 170.542 107.638 L 171.902 108.046 L 173.262 108.726 L 174.622 109.678 L 175.982 110.902 L 186.626 124.115 L 172.190 143.985 C 171.227 143.746 170.219 143.627 169.182 143.627 C 166.683 143.627 164.346 144.323 162.364 145.544 L 144.772 132.763 L 162.382 110.902 L 163.742 109.678 L 165.102 108.726 L 166.462 108.046 L 167.822 107.638 L 169.182 107.502 Z" fill="#FFFFFF" fill-rule="evenodd" />
+      <g id="Pas-do-Moinho">
+        <g id="Pa-1">
+          <path id="Grade-1" d="M 195.162 121.043 L 247.122 49.526 L 265.689 63.016 L 213.729 134.533 Z M 208.152 103.164 L 226.719 116.654 M 221.142 85.285 L 239.709 98.774 M 234.132 67.405 L 252.699 80.895" fill="none" stroke="#FFFFFF" stroke-width="2.72" stroke-linecap="butt" stroke-linejoin="miter" />
+          <path id="Haste-1" d="M 174.178 149.925 L 247.622 48.838" fill="none" stroke="#FFFFFF" stroke-width="4.08" stroke-linecap="round" />
+        </g>
+        <g id="Pa-2">
+          <path id="Grade-2" d="M 204.941 182.782 L 276.458 234.742 L 262.968 253.309 L 191.451 201.349 Z M 222.820 195.772 L 209.330 214.339 M 240.699 208.762 L 227.209 227.329 M 258.578 221.752 L 245.089 240.319" fill="none" stroke="#FFFFFF" stroke-width="2.72" stroke-linecap="butt" stroke-linejoin="miter" />
+          <path id="Haste-2" d="M 176.059 161.798 L 277.145 235.242" fill="none" stroke="#FFFFFF" stroke-width="4.08" stroke-linecap="round" />
+        </g>
+        <g id="Pa-3">
+          <path id="Grade-3" d="M 143.202 192.560 L 91.242 264.077 L 72.675 250.588 L 124.635 179.071 Z M 130.212 210.439 L 111.645 196.950 M 117.222 228.319 L 98.655 214.829 M 104.232 246.198 L 85.665 232.708" fill="none" stroke="#FFFFFF" stroke-width="2.72" stroke-linecap="butt" stroke-linejoin="miter" />
+          <path id="Haste-3" d="M 164.186 163.678 L 90.742 264.765" fill="none" stroke="#FFFFFF" stroke-width="4.08" stroke-linecap="round" />
+        </g>
+        <g id="Pa-4">
+          <path id="Grade-4" d="M 133.423 130.822 L 61.906 78.861 L 75.396 60.294 L 146.913 112.255 Z M 115.544 117.831 L 129.034 99.265 M 97.665 104.841 L 111.155 86.275 M 79.786 91.851 L 93.275 73.284" fill="none" stroke="#FFFFFF" stroke-width="2.72" stroke-linecap="butt" stroke-linejoin="miter" />
+          <path id="Haste-4" d="M 162.305 151.805 L 61.219 78.362" fill="none" stroke="#FFFFFF" stroke-width="4.08" stroke-linecap="round" />
+        </g>
+      </g>
+      <path id="Cubo-Central" d="M 178.107 156.802 C 178.107 161.731 174.111 165.727 169.182 165.727 C 164.253 165.727 160.257 161.731 160.257 156.802 C 160.257 151.873 164.253 147.877 169.182 147.877 C 174.111 147.877 178.107 151.873 178.107 156.802 Z M 165.612 156.802 C 165.612 158.773 167.210 160.372 169.182 160.372 C 171.154 160.372 172.752 158.773 172.752 156.802 C 172.752 154.830 171.154 153.232 169.182 153.232 C 167.210 153.232 165.612 154.830 165.612 156.802 Z" fill="#FFFFFF" fill-rule="evenodd" />
+    </g>
+    
+  </g>
+</svg>

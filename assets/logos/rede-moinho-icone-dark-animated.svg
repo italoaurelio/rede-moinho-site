@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320">
+  <style>
+    @keyframes rm-windmill-spin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    .rm-rotor-spin {
+      animation: rm-windmill-spin 22s linear infinite;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .rm-rotor-spin {
+        animation: none;
+      }
+    }
+  </style>
+  <defs>
+    <mask id="rm-mask-rotor" maskUnits="userSpaceOnUse" x="0" y="0" width="320" height="320">
+      <rect x="0" y="0" width="320" height="320" fill="#FFFFFF"/>
+      <path id="Mask-Hub-Halo" d="M 172.554 150.971 C 172.554 157.905 166.933 163.525 160.000 163.525 C 153.067 163.525 147.446 157.905 147.446 150.971 C 147.446 144.038 153.067 138.417 160.000 138.417 C 166.933 138.417 172.554 144.038 172.554 150.971 Z" fill="#000000"/>
+      <g id="Mask-Rotor-Cutouts" class="rm-rotor-spin" style="transform-box: view-box; transform-origin: 160.000px 150.971px;">
+        <path id="KO-1" d="M 156.068 148.115 L 180.824 114.041 L 188.687 119.754 L 163.932 153.828 Z" fill="#000000"/>
+        <path id="KO-2" d="M 178.206 117.645 L 232.954 42.291 L 258.181 60.620 L 203.433 135.974 Z" fill="#000000"/>
+        <path id="KO-3" d="M 162.856 147.040 L 196.930 171.795 L 191.217 179.658 L 157.144 154.903 Z" fill="#000000"/>
+        <path id="KO-4" d="M 193.326 169.177 L 268.680 223.925 L 250.351 249.152 L 174.997 194.404 Z" fill="#000000"/>
+        <path id="KO-5" d="M 163.932 153.828 L 139.176 187.901 L 131.313 182.188 L 156.068 148.115 Z" fill="#000000"/>
+        <path id="KO-6" d="M 141.794 184.297 L 87.046 259.651 L 61.819 241.322 L 116.567 165.968 Z" fill="#000000"/>
+        <path id="KO-7" d="M 157.144 154.903 L 123.070 130.147 L 128.783 122.284 L 162.856 147.040 Z" fill="#000000"/>
+        <path id="KO-8" d="M 126.674 132.765 L 51.320 78.017 L 69.649 52.790 L 145.003 107.538 Z" fill="#000000"/>
+      </g>
+    </mask>
+  </defs>
+  <g id="Logo-Rede-Moinho-Animated">
+    <g id="Simbolo">
+      <g id="Base-Com-Recorte" mask="url(#rm-mask-rotor)">
+        <g id="Torre-e-Base">
+          <g id="Blocos-Mosaico">
+            <path id="Bloco-1" d="M 165.670 213.336 L 176.199 213.336 L 176.199 223.866 L 165.670 223.866 Z" fill="#D95D39"/>
+            <path id="Bloco-2" d="M 176.199 223.866 L 186.728 223.866 L 186.728 234.395 L 176.199 234.395 Z" fill="#D95D39"/>
+            <path id="Bloco-3" d="M 186.728 213.336 L 197.257 213.336 L 197.257 223.866 L 186.728 223.866 Z" fill="#D95D39"/>
+            <path id="Bloco-4" d="M 186.728 234.395 L 197.257 234.395 L 197.257 244.924 L 186.728 244.924 Z" fill="#D95D39"/>
+          </g>
+          <path id="Porta" d="M 165.670 298.380 L 165.670 254.643 L 189.968 254.643 L 189.968 298.380 Z" fill="#F4F4F5"/>
+          <path id="Parede-1" d="M 100.874 298.380 L 111.404 174.459" fill="none" stroke="#F4F4F5" stroke-width="3.24" stroke-linecap="round" stroke-linejoin="round"/>
+          <path id="Parede-2" d="M 219.126 298.380 L 208.596 174.459" fill="none" stroke="#F4F4F5" stroke-width="3.24" stroke-linecap="round" stroke-linejoin="round"/>
+          <path id="Chao-e-Grama" d="M 70.907 298.380 L 127.602 298.380 L 125.173 279.752 L 134.892 289.471 L 140.561 267.602 L 146.231 290.281 L 154.735 282.181 L 155.950 298.380 L 249.093 298.380" fill="none" stroke="#F4F4F5" stroke-width="3.24" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+        <path id="Telhado" d="M 153.520 107.234 L 154.816 106.068 L 156.112 105.161 L 157.408 104.513 L 158.704 104.124 L 160.000 103.995 L 161.296 104.124 L 162.592 104.513 L 163.888 105.161 L 165.184 106.068 L 166.480 107.234 L 213.456 165.550 L 214.752 167.190 L 215.724 168.709 L 216.372 170.106 L 216.696 171.382 L 216.696 172.536 L 216.372 173.568 L 215.724 174.480 L 214.752 175.269 L 213.456 175.937 L 211.836 176.484 L 206.977 176.484 L 113.023 176.484 L 108.164 176.484 L 106.544 175.937 L 105.248 175.269 L 104.276 174.480 L 103.628 173.568 L 103.304 172.536 L 103.304 171.382 L 103.628 170.106 L 104.276 168.709 L 105.248 167.190 L 106.544 165.550 Z" fill="#F4F4F5"/>
+      </g>
+      <g id="Pas-do-Moinho" class="rm-rotor-spin" style="transform-box: view-box; transform-origin: 160.000px 150.971px;">
+        <g id="Pa-1">
+          <path id="Grade-1" d="M 184.756 116.898 L 234.267 48.751 L 251.959 61.605 L 202.448 129.752 Z M 197.134 99.861 L 214.825 112.715 M 209.511 82.825 L 227.203 95.678 M 221.889 65.788 L 239.581 78.642" fill="none" stroke="#F4F4F5" stroke-width="2.59" stroke-linecap="butt" stroke-linejoin="miter"/>
+          <path id="Haste-1" d="M 164.761 144.419 L 234.743 48.096" fill="none" stroke="#F4F4F5" stroke-width="3.89" stroke-linecap="round"/>
+        </g>
+        <g id="Pa-2">
+          <path id="Grade-2" d="M 194.073 175.727 L 262.220 225.238 L 249.366 242.930 L 181.219 193.419 Z M 211.110 188.105 L 198.256 205.796 M 228.147 200.482 L 215.293 218.174 M 245.183 212.860 L 232.329 230.552" fill="none" stroke="#F4F4F5" stroke-width="2.59" stroke-linecap="butt" stroke-linejoin="miter"/>
+          <path id="Haste-2" d="M 166.553 155.732 L 262.875 225.714" fill="none" stroke="#F4F4F5" stroke-width="3.89" stroke-linecap="round"/>
+        </g>
+        <g id="Pa-3">
+          <path id="Grade-3" d="M 135.244 185.044 L 85.733 253.191 L 68.041 240.337 L 117.552 172.190 Z M 122.866 202.081 L 105.175 189.227 M 110.489 219.118 L 92.797 206.264 M 98.111 236.154 L 80.419 223.300" fill="none" stroke="#F4F4F5" stroke-width="2.59" stroke-linecap="butt" stroke-linejoin="miter"/>
+          <path id="Haste-3" d="M 155.239 157.524 L 85.257 253.846" fill="none" stroke="#F4F4F5" stroke-width="3.89" stroke-linecap="round"/>
+        </g>
+        <g id="Pa-4">
+          <path id="Grade-4" d="M 125.927 126.215 L 57.780 76.704 L 70.634 59.012 L 138.781 108.524 Z M 108.890 113.838 L 121.744 96.146 M 91.853 101.460 L 104.707 83.768 M 74.817 89.082 L 87.671 71.390" fill="none" stroke="#F4F4F5" stroke-width="2.59" stroke-linecap="butt" stroke-linejoin="miter"/>
+          <path id="Haste-4" d="M 153.447 146.210 L 57.125 76.228" fill="none" stroke="#F4F4F5" stroke-width="3.89" stroke-linecap="round"/>
+        </g>
+      </g>
+      <path id="Cubo-Central" d="M 168.504 150.971 C 168.504 155.668 164.697 159.475 160.000 159.475 C 155.303 159.475 151.496 155.668 151.496 150.971 C 151.496 146.274 155.303 142.467 160.000 142.467 C 164.697 142.467 168.504 146.274 168.504 150.971 Z M 156.598 150.971 C 156.598 152.850 158.121 154.373 160.000 154.373 C 161.879 154.373 163.402 152.850 163.402 150.971 C 163.402 149.092 161.879 147.569 160.000 147.569 C 158.121 147.569 156.598 149.092 156.598 150.971 Z" fill="#D95D39" fill-rule="evenodd"/>
+    </g>
+  </g>
+</svg>

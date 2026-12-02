@@ -1,0 +1,948 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Rede Moinho — Engenharia de Software, Dados e Automação para PMEs</title>
+  <meta name="description" content="Software sob medida, engenharia de dados, automação de processos e observabilidade em produção para PMEs. Estúdio técnico fundado por Ítalo Aurélio em Cataguases, MG." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Rede Moinho — Processos que giram sozinhos." />
+  <meta property="og:description" content="Engenharia próxima do banco à interface: roteirização logística, portaria e ingressos, pipelines de dados, OCR e monitoramento em produção." />
+  <meta property="og:locale" content="pt_BR" />
+  <link rel="icon" href="assets/logos/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles/main.css" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('rm-theme');
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.setAttribute('data-theme', saved);
+        } else {
+          document.documentElement.setAttribute('data-theme', 'light');
+        }
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'light');
+      }
+    })();
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Rede Moinho",
+    "description": "Engenharia de software sob medida, dados e automação de processos para PMEs.",
+    "email": "mailto:italoaurelio0@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Cataguases",
+      "addressRegion": "MG",
+      "addressCountry": "BR"
+    },
+    "founder": {
+      "@type": "Person",
+      "name": "Ítalo Aurélio de Paula Vieira",
+      "jobTitle": "Fundador & Engenheiro de Software Full Stack",
+      "sameAs": [
+        "https://www.linkedin.com/in/italoaurelio/",
+        "https://github.com/italoaurelio"
+      ]
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Ir para o conteúdo principal</a>
+
+  <header class="site-header" id="topo">
+    <div class="container header-inner">
+      <a class="brand-link" href="#topo" aria-label="Rede Moinho — Início">
+        <span class="brand-wordmark-text">
+          <span class="brand-word-top">REDE</span>
+          <span class="brand-word-bottom">MOINHO</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegação principal">
+        <a href="#marca">A Marca</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#fundador">Fundador</a>
+        <a href="#contato">Dúvidas</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="themeToggle" class="btn btn-outline btn-icon" type="button" aria-label="Ativar tema escuro" title="Alternar tema claro/escuro">
+          <svg class="tech-icon rm-only-light" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"/>
+          </svg>
+          <svg class="tech-icon rm-only-dark" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.75"/>
+            <path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9L17 7M7 17l-2.1 2.1" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
+          </svg>
+        </button>
+        <a class="btn btn-cta nav-primary-cta" href="#contato">Conversar sobre seu processo</a>
+        <button id="mobileMenuBtn" class="btn btn-outline btn-mono mobile-toggle" type="button" aria-expanded="false" aria-controls="mobileDrawer">MENU</button>
+      </div>
+    </div>
+
+    <div id="mobileDrawer" class="mobile-drawer" hidden>
+      <div class="container mobile-drawer-inner">
+        <a href="#marca">A Marca</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#fundador">Fundador</a>
+        <a href="#contato">Dúvidas &amp; Contato</a>
+        <a class="mobile-drawer-cta" href="#contato">Conversar sobre seu processo</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <!-- 01 · HERO NATURAL COM SÍMBOLO ANIMADO INTEGRADO AO TÍTULO -->
+    <section class="hero-section">
+      <div class="container">
+        <div class="hero-status-line">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span class="mono-meta">ENGENHARIA DE SOFTWARE, DADOS E AUTOMAÇÃO PARA PMES · ATENDIMENTO PJ</span>
+        </div>
+
+        <div class="hero-lockup">
+          <div class="hero-emblem" aria-hidden="true">
+            <svg class="hero-windmill-svg rm-only-light" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320">
+              <style>
+                @keyframes rm-windmill-spin {
+                  from { transform: rotate(0deg); }
+                  to { transform: rotate(360deg); }
+                }
+                .rm-rotor-spin {
+                  animation: rm-windmill-spin 22s linear infinite;
+                }
+                @media (prefers-reduced-motion: reduce) {
+                  .rm-rotor-spin {
+                    animation: none;
+                  }
+                }
+              </style>
+              <defs>
+                <mask id="hero-l-rm-mask-rotor" maskUnits="userSpaceOnUse" x="0" y="0" width="320" height="320">
+                  <rect x="0" y="0" width="320" height="320" fill="#FFFFFF"/>
+                  <path id="hero-l-Mask-Hub-Halo" d="M 172.554 150.971 C 172.554 157.905 166.933 163.525 160.000 163.525 C 153.067 163.525 147.446 157.905 147.446 150.971 C 147.446 144.038 153.067 138.417 160.000 138.417 C 166.933 138.417 172.554 144.038 172.554 150.971 Z" fill="#000000"/>
+                  <g id="hero-l-Mask-Rotor-Cutouts" class="rm-rotor-spin" style="transform-box: view-box; transform-origin: 160.000px 150.971px;">
+                    <path id="hero-l-KO-1" d="M 156.068 148.115 L 180.824 114.041 L 188.687 119.754 L 163.932 153.828 Z" fill="#000000"/>
+                    <path id="hero-l-KO-2" d="M 178.206 117.645 L 232.954 42.291 L 258.181 60.620 L 203.433 135.974 Z" fill="#000000"/>
+                    <path id="hero-l-KO-3" d="M 162.856 147.040 L 196.930 171.795 L 191.217 179.658 L 157.144 154.903 Z" fill="#000000"/>
+                    <path id="hero-l-KO-4" d="M 193.326 169.177 L 268.680 223.925 L 250.351 249.152 L 174.997 194.404 Z" fill="#000000"/>
+                    <path id="hero-l-KO-5" d="M 163.932 153.828 L 139.176 187.901 L 131.313 182.188 L 156.068 148.115 Z" fill="#000000"/>
+                    <path id="hero-l-KO-6" d="M 141.794 184.297 L 87.046 259.651 L 61.819 241.322 L 116.567 165.968 Z" fill="#000000"/>
+                    <path id="hero-l-KO-7" d="M 157.144 154.903 L 123.070 130.147 L 128.783 122.284 L 162.856 147.040 Z" fill="#000000"/>
+                    <path id="hero-l-KO-8" d="M 126.674 132.765 L 51.320 78.017 L 69.649 52.790 L 145.003 107.538 Z" fill="#000000"/>
+                  </g>
+                </mask>
+              </defs>
+              <g id="hero-l-Logo-Rede-Moinho-Animated">
+                <g id="hero-l-Simbolo">
+                  <g id="hero-l-Base-Com-Recorte" mask="url(#hero-l-rm-mask-rotor)">
+                    <g id="hero-l-Torre-e-Base">
+                      <g id="hero-l-Blocos-Mosaico">
+                        <path id="hero-l-Bloco-1" d="M 165.670 213.336 L 176.199 213.336 L 176.199 223.866 L 165.670 223.866 Z" fill="#D95D39"/>
+                        <path id="hero-l-Bloco-2" d="M 176.199 223.866 L 186.728 223.866 L 186.728 234.395 L 176.199 234.395 Z" fill="#D95D39"/>
+                        <path id="hero-l-Bloco-3" d="M 186.728 213.336 L 197.257 213.336 L 197.257 223.866 L 186.728 223.866 Z" fill="#D95D39"/>
+                        <path id="hero-l-Bloco-4" d="M 186.728 234.395 L 197.257 234.395 L 197.257 244.924 L 186.728 244.924 Z" fill="#D95D39"/>
+                      </g>
+                      <path id="hero-l-Porta" d="M 165.670 298.380 L 165.670 254.643 L 189.968 254.643 L 189.968 298.380 Z" fill="#18181B"/>
+                      <path id="hero-l-Parede-1" d="M 100.874 298.380 L 111.404 174.459" fill="none" stroke="#18181B" stroke-width="3.24" stroke-linecap="round" stroke-linejoin="round"/>
+                      <path id="hero-l-Parede-2" d="M 219.126 298.380 L 208.596 174.459" fill="none" stroke="#18181B" stroke-width="3.24" stroke-linecap="round" stroke-linejoin="round"/>
+                      <path id="hero-l-Chao-e-Grama" d="M 70.907 298.380 L 127.602 298.380 L 125.173 279.752 L 134.892 289.471 L 140.561 267.602 L 146.231 290.281 L 154.735 282.181 L 155.950 298.380 L 249.093 298.380" fill="none" stroke="#18181B" stroke-width="3.24" stroke-linecap="round" stroke-linejoin="round"/>
+                    </g>
+                    <path id="hero-l-Telhado" d="M 153.520 107.234 L 154.816 106.068 L 156.112 105.161 L 157.408 104.513 L 158.704 104.124 L 160.000 103.995 L 161.296 104.124 L 162.592 104.513 L 163.888 105.161 L 165.184 106.068 L 166.480 107.234 L 213.456 165.550 L 214.752 167.190 L 215.724 168.709 L 216.372 170.106 L 216.696 171.382 L 216.696 172.536 L 216.372 173.568 L 215.724 174.480 L 214.752 175.269 L 213.456 175.937 L 211.836 176.484 L 206.977 176.484 L 113.023 176.484 L 108.164 176.484 L 106.544 175.937 L 105.248 175.269 L 104.276 174.480 L 103.628 173.568 L 103.304 172.536 L 103.304 171.382 L 103.628 170.106 L 104.276 168.709 L 105.248 167.190 L 106.544 165.550 Z" fill="#18181B"/>
+                  </g>
+                  <g id="hero-l-Pas-do-Moinho" class="rm-rotor-spin" style="transform-box: view-box; transform-origin: 160.000px 150.971px;">
+                    <g id="hero-l-Pa-1">
+                      <path id="hero-l-Grade-1" d="M 184.756 116.898 L 234.267 48.751 L 251.959 61.605 L 202.448 129.752 Z M 197.134 99.861 L 214.825 112.715 M 209.511 82.825 L 227.203 95.678 M 221.889 65.788 L 239.581 78.642" fill="none" stroke="#18181B" stroke-width="2.59" stroke-linecap="butt" stroke-linejoin="miter"/>
+                      <path id="hero-l-Haste-1" d="M 164.761 144.419 L 234.743 48.096" fill="none" stroke="#18181B" stroke-width="3.89" stroke-linecap="round"/>
+                    </g>
+                    <g id="hero-l-Pa-2">
+                      <path id="hero-l-Grade-2" d="M 194.073 175.727 L 262.220 225.238 L 249.366 242.930 L 181.219 193.419 Z M 211.110 188.105 L 198.256 205.796 M 228.147 200.482 L 215.293 218.174 M 245.183 212.860 L 232.329 230.552" fill="none" stroke="#18181B" stroke-width="2.59" stroke-linecap="butt" stroke-linejoin="miter"/>
+                      <path id="hero-l-Haste-2" d="M 166.553 155.732 L 262.875 225.714" fill="none" stroke="#18181B" stroke-width="3.89" stroke-linecap="round"/>
+                    </g>
+                    <g id="hero-l-Pa-3">
+                      <path id="hero-l-Grade-3" d="M 135.244 185.044 L 85.733 253.191 L 68.041 240.337 L 117.552 172.190 Z M 122.866 202.081 L 105.175 189.227 M 110.489 219.118 L 92.797 206.264 M 98.111 236.154 L 80.419 223.300" fill="none" stroke="#18181B" stroke-width="2.59" stroke-linecap="butt" stroke-linejoin="miter"/>
+                      <path id="hero-l-Haste-3" d="M 155.239 157.524 L 85.257 253.846" fill="none" stroke="#18181B" stroke-width="3.89" stroke-linecap="round"/>
+                    </g>
+                    <g id="hero-l-Pa-4">
+                      <path id="hero-l-Grade-4" d="M 125.927 126.215 L 57.780 76.704 L 70.634 59.012 L 138.781 108.524 Z M 108.890 113.838 L 121.744 96.146 M 91.853 101.460 L 104.707 83.768 M 74.817 89.082 L 87.671 71.390" fill="none" stroke="#18181B" stroke-width="2.59" stroke-linecap="butt" stroke-linejoin="miter"/>
+                      <path id="hero-l-Haste-4" d="M 153.447 146.210 L 57.125 76.228" fill="none" stroke="#18181B" stroke-width="3.89" stroke-linecap="round"/>
+                    </g>
+                  </g>
+                  <path id="hero-l-Cubo-Central" d="M 168.504 150.971 C 168.504 155.668 164.697 159.475 160.000 159.475 C 155.303 159.475 151.496 155.668 151.496 150.971 C 151.496 146.274 155.303 142.467 160.000 142.467 C 164.697 142.467 168.504 146.274 168.504 150.971 Z M 156.598 150.971 C 156.598 152.850 158.121 154.373 160.000 154.373 C 161.879 154.373 163.402 152.850 163.402 150.971 C 163.402 149.092 161.879 147.569 160.000 147.569 C 158.121 147.569 156.598 149.092 156.598 150.971 Z" fill="#D95D39" fill-rule="evenodd"/>
+                </g>
+              </g>
+            </svg>
+
+            <svg class="hero-windmill-svg rm-only-dark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320">
+              <style>
+                @keyframes rm-windmill-spin {
+                  from { transform: rotate(0deg); }
+                  to { transform: rotate(360deg); }
+                }
+                .rm-rotor-spin {
+                  animation: rm-windmill-spin 22s linear infinite;
+                }
+                @media (prefers-reduced-motion: reduce) {
+                  .rm-rotor-spin {
+                    animation: none;
+                  }
+                }
+              </style>
+              <defs>
+                <mask id="hero-d-rm-mask-rotor" maskUnits="userSpaceOnUse" x="0" y="0" width="320" height="320">
+                  <rect x="0" y="0" width="320" height="320" fill="#FFFFFF"/>
+                  <path id="hero-d-Mask-Hub-Halo" d="M 172.554 150.971 C 172.554 157.905 166.933 163.525 160.000 163.525 C 153.067 163.525 147.446 157.905 147.446 150.971 C 147.446 144.038 153.067 138.417 160.000 138.417 C 166.933 138.417 172.554 144.038 172.554 150.971 Z" fill="#000000"/>
+                  <g id="hero-d-Mask-Rotor-Cutouts" class="rm-rotor-spin" style="transform-box: view-box; transform-origin: 160.000px 150.971px;">
+                    <path id="hero-d-KO-1" d="M 156.068 148.115 L 180.824 114.041 L 188.687 119.754 L 163.932 153.828 Z" fill="#000000"/>
+                    <path id="hero-d-KO-2" d="M 178.206 117.645 L 232.954 42.291 L 258.181 60.620 L 203.433 135.974 Z" fill="#000000"/>
+                    <path id="hero-d-KO-3" d="M 162.856 147.040 L 196.930 171.795 L 191.217 179.658 L 157.144 154.903 Z" fill="#000000"/>
+                    <path id="hero-d-KO-4" d="M 193.326 169.177 L 268.680 223.925 L 250.351 249.152 L 174.997 194.404 Z" fill="#000000"/>
+                    <path id="hero-d-KO-5" d="M 163.932 153.828 L 139.176 187.901 L 131.313 182.188 L 156.068 148.115 Z" fill="#000000"/>
+                    <path id="hero-d-KO-6" d="M 141.794 184.297 L 87.046 259.651 L 61.819 241.322 L 116.567 165.968 Z" fill="#000000"/>
+                    <path id="hero-d-KO-7" d="M 157.144 154.903 L 123.070 130.147 L 128.783 122.284 L 162.856 147.040 Z" fill="#000000"/>
+                    <path id="hero-d-KO-8" d="M 126.674 132.765 L 51.320 78.017 L 69.649 52.790 L 145.003 107.538 Z" fill="#000000"/>
+                  </g>
+                </mask>
+              </defs>
+              <g id="hero-d-Logo-Rede-Moinho-Animated">
+                <g id="hero-d-Simbolo">
+                  <g id="hero-d-Base-Com-Recorte" mask="url(#hero-d-rm-mask-rotor)">
+                    <g id="hero-d-Torre-e-Base">
+                      <g id="hero-d-Blocos-Mosaico">
+                        <path id="hero-d-Bloco-1" d="M 165.670 213.336 L 176.199 213.336 L 176.199 223.866 L 165.670 223.866 Z" fill="#D95D39"/>
+                        <path id="hero-d-Bloco-2" d="M 176.199 223.866 L 186.728 223.866 L 186.728 234.395 L 176.199 234.395 Z" fill="#D95D39"/>
+                        <path id="hero-d-Bloco-3" d="M 186.728 213.336 L 197.257 213.336 L 197.257 223.866 L 186.728 223.866 Z" fill="#D95D39"/>
+                        <path id="hero-d-Bloco-4" d="M 186.728 234.395 L 197.257 234.395 L 197.257 244.924 L 186.728 244.924 Z" fill="#D95D39"/>
+                      </g>
+                      <path id="hero-d-Porta" d="M 165.670 298.380 L 165.670 254.643 L 189.968 254.643 L 189.968 298.380 Z" fill="#F4F4F5"/>
+                      <path id="hero-d-Parede-1" d="M 100.874 298.380 L 111.404 174.459" fill="none" stroke="#F4F4F5" stroke-width="3.24" stroke-linecap="round" stroke-linejoin="round"/>
+                      <path id="hero-d-Parede-2" d="M 219.126 298.380 L 208.596 174.459" fill="none" stroke="#F4F4F5" stroke-width="3.24" stroke-linecap="round" stroke-linejoin="round"/>
+                      <path id="hero-d-Chao-e-Grama" d="M 70.907 298.380 L 127.602 298.380 L 125.173 279.752 L 134.892 289.471 L 140.561 267.602 L 146.231 290.281 L 154.735 282.181 L 155.950 298.380 L 249.093 298.380" fill="none" stroke="#F4F4F5" stroke-width="3.24" stroke-linecap="round" stroke-linejoin="round"/>
+                    </g>
+                    <path id="hero-d-Telhado" d="M 153.520 107.234 L 154.816 106.068 L 156.112 105.161 L 157.408 104.513 L 158.704 104.124 L 160.000 103.995 L 161.296 104.124 L 162.592 104.513 L 163.888 105.161 L 165.184 106.068 L 166.480 107.234 L 213.456 165.550 L 214.752 167.190 L 215.724 168.709 L 216.372 170.106 L 216.696 171.382 L 216.696 172.536 L 216.372 173.568 L 215.724 174.480 L 214.752 175.269 L 213.456 175.937 L 211.836 176.484 L 206.977 176.484 L 113.023 176.484 L 108.164 176.484 L 106.544 175.937 L 105.248 175.269 L 104.276 174.480 L 103.628 173.568 L 103.304 172.536 L 103.304 171.382 L 103.628 170.106 L 104.276 168.709 L 105.248 167.190 L 106.544 165.550 Z" fill="#F4F4F5"/>
+                  </g>
+                  <g id="hero-d-Pas-do-Moinho" class="rm-rotor-spin" style="transform-box: view-box; transform-origin: 160.000px 150.971px;">
+                    <g id="hero-d-Pa-1">
+                      <path id="hero-d-Grade-1" d="M 184.756 116.898 L 234.267 48.751 L 251.959 61.605 L 202.448 129.752 Z M 197.134 99.861 L 214.825 112.715 M 209.511 82.825 L 227.203 95.678 M 221.889 65.788 L 239.581 78.642" fill="none" stroke="#F4F4F5" stroke-width="2.59" stroke-linecap="butt" stroke-linejoin="miter"/>
+                      <path id="hero-d-Haste-1" d="M 164.761 144.419 L 234.743 48.096" fill="none" stroke="#F4F4F5" stroke-width="3.89" stroke-linecap="round"/>
+                    </g>
+                    <g id="hero-d-Pa-2">
+                      <path id="hero-d-Grade-2" d="M 194.073 175.727 L 262.220 225.238 L 249.366 242.930 L 181.219 193.419 Z M 211.110 188.105 L 198.256 205.796 M 228.147 200.482 L 215.293 218.174 M 245.183 212.860 L 232.329 230.552" fill="none" stroke="#F4F4F5" stroke-width="2.59" stroke-linecap="butt" stroke-linejoin="miter"/>
+                      <path id="hero-d-Haste-2" d="M 166.553 155.732 L 262.875 225.714" fill="none" stroke="#F4F4F5" stroke-width="3.89" stroke-linecap="round"/>
+                    </g>
+                    <g id="hero-d-Pa-3">
+                      <path id="hero-d-Grade-3" d="M 135.244 185.044 L 85.733 253.191 L 68.041 240.337 L 117.552 172.190 Z M 122.866 202.081 L 105.175 189.227 M 110.489 219.118 L 92.797 206.264 M 98.111 236.154 L 80.419 223.300" fill="none" stroke="#F4F4F5" stroke-width="2.59" stroke-linecap="butt" stroke-linejoin="miter"/>
+                      <path id="hero-d-Haste-3" d="M 155.239 157.524 L 85.257 253.846" fill="none" stroke="#F4F4F5" stroke-width="3.89" stroke-linecap="round"/>
+                    </g>
+                    <g id="hero-d-Pa-4">
+                      <path id="hero-d-Grade-4" d="M 125.927 126.215 L 57.780 76.704 L 70.634 59.012 L 138.781 108.524 Z M 108.890 113.838 L 121.744 96.146 M 91.853 101.460 L 104.707 83.768 M 74.817 89.082 L 87.671 71.390" fill="none" stroke="#F4F4F5" stroke-width="2.59" stroke-linecap="butt" stroke-linejoin="miter"/>
+                      <path id="hero-d-Haste-4" d="M 153.447 146.210 L 57.125 76.228" fill="none" stroke="#F4F4F5" stroke-width="3.89" stroke-linecap="round"/>
+                    </g>
+                  </g>
+                  <path id="hero-d-Cubo-Central" d="M 168.504 150.971 C 168.504 155.668 164.697 159.475 160.000 159.475 C 155.303 159.475 151.496 155.668 151.496 150.971 C 151.496 146.274 155.303 142.467 160.000 142.467 C 164.697 142.467 168.504 146.274 168.504 150.971 Z M 156.598 150.971 C 156.598 152.850 158.121 154.373 160.000 154.373 C 161.879 154.373 163.402 152.850 163.402 150.971 C 163.402 149.092 161.879 147.569 160.000 147.569 C 158.121 147.569 156.598 149.092 156.598 150.971 Z" fill="#D95D39" fill-rule="evenodd"/>
+                </g>
+              </g>
+            </svg>
+          </div>
+
+          <div class="hero-copy">
+            <h1 class="hero-title">Processos que <span class="accent-word">giram sozinhos.</span></h1>
+            <p class="hero-lead">
+              Software sob medida, engenharia de dados e automação para PMEs. Do banco à interface, acompanhando cada entrega em produção.
+            </p>
+            <div class="hero-ctas">
+              <a class="btn btn-cta" href="#contato">Conversar sobre seu processo</a>
+              <a class="btn btn-outline" href="#projetos">Ver 6 projetos em produção</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAIXA DE IMPACTO EM SINTONIA COM LIGHT/DARK MODE -->
+    <section class="impact-band" aria-label="Números auditados de sistemas em produção">
+      <div class="container">
+        <div class="facts-strip">
+          <div class="fact-cell">
+            <div class="fact-top">
+              <svg class="tech-icon icon-terracotta" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <rect x="3" y="5" width="18" height="14" stroke="currentColor" stroke-width="1.75"/>
+                <path d="M8 9h8M8 13h4" stroke="currentColor" stroke-width="1.75"/>
+                <rect x="15" y="13" width="3" height="3" fill="currentColor"/>
+              </svg>
+              <span class="mono-meta fact-tag">INGRESSOS FOJB</span>
+            </div>
+            <span class="fact-val">23.639</span>
+            <span class="fact-desc">pessoas com ingresso emitido e check-in por QR Code nos museus da Fundação.</span>
+          </div>
+
+          <div class="fact-cell">
+            <div class="fact-top">
+              <svg class="tech-icon icon-moss" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M4 17h4l4-10h4l4 6" stroke="currentColor" stroke-width="1.75"/>
+                <rect x="3" y="15" width="4" height="4" fill="currentColor"/>
+                <rect x="17" y="11" width="4" height="4" fill="currentColor"/>
+              </svg>
+              <span class="mono-meta fact-tag">ROTEIRIZADOR · JUNHO</span>
+            </div>
+            <span class="fact-val">19.316</span>
+            <span class="fact-desc">entregas roteirizadas em 1 mês com 95% de aderência ao que realmente saiu.</span>
+          </div>
+
+          <div class="fact-cell">
+            <div class="fact-top">
+              <svg class="tech-icon icon-terracotta" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <rect x="4" y="4" width="16" height="4" stroke="currentColor" stroke-width="1.75"/>
+                <rect x="4" y="10" width="16" height="4" stroke="currentColor" stroke-width="1.75"/>
+                <rect x="4" y="16" width="16" height="4" stroke="currentColor" stroke-width="1.75"/>
+              </svg>
+              <span class="mono-meta fact-tag">PLATAFORMA DE DADOS</span>
+            </div>
+            <span class="fact-val">8 mi</span>
+            <span class="fact-desc">linhas tratadas no pipeline Dagster + dbt preservando 174 colunas do BI legado.</span>
+          </div>
+
+          <div class="fact-cell">
+            <div class="fact-top">
+              <svg class="tech-icon icon-moss" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.75"/>
+                <path d="M12 12l4-3" stroke="currentColor" stroke-width="1.75"/>
+                <rect x="10.5" y="10.5" width="3" height="3" fill="currentColor"/>
+              </svg>
+              <span class="mono-meta fact-tag">MONITORAMENTO 24H</span>
+            </div>
+            <span class="fact-val">45</span>
+            <span class="fact-desc">serviços e agendamentos vigiados continuamente com alertas no WhatsApp e push.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 · O QUE É A REDE MOINHO (1/3 + 2/3 Editorial Suíço) -->
+    <section id="marca" class="band">
+      <div class="container">
+        <div class="swiss-grid">
+          <div class="swiss-index">
+            <span class="eyebrow">01 · A MARCA</span>
+            <h2 class="section-title">Do moinho no traço ao código em produção.</h2>
+            <p class="index-note">
+              A <strong>Rede Moinho</strong> nasce da consolidação dos contratos PJ desenvolvidos por Ítalo Aurélio para operações que não podem parar.
+            </p>
+          </div>
+
+          <div class="swiss-body">
+            <div class="metaphor-split">
+              <div class="metaphor-item">
+                <div class="metaphor-head">
+                  <svg class="tech-icon icon-terracotta" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M12 3v18M3 12h18M5.5 5.5l13 13M18.5 5.5l-13 13" stroke="currentColor" stroke-width="1.75"/>
+                  </svg>
+                  <h3>O Moinho · Fluxo contínuo</h3>
+                </div>
+                <p>
+                  Pega trabalho manual repetitivo, conferências lentas e gargalos de planilha e transforma em engrenagem previsível rodando com alertas.
+                </p>
+              </div>
+              <div class="metaphor-item">
+                <div class="metaphor-head">
+                  <svg class="tech-icon icon-moss" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <rect x="4" y="4" width="5" height="5" fill="currentColor"/>
+                    <rect x="10" y="10" width="5" height="5" fill="currentColor"/>
+                    <rect x="15" y="4" width="5" height="5" fill="currentColor"/>
+                    <rect x="15" y="15" width="5" height="5" fill="currentColor"/>
+                  </svg>
+                  <h3>A Rede · Conexão modular</h3>
+                </div>
+                <p>
+                  Representada pelos quatro blocos em malha <code>3×3</code> na torre da logo: APIs, bancos, apps de campo e painéis conectados sem ruído.
+                </p>
+              </div>
+            </div>
+
+            <div class="diagram-plate">
+              <svg viewBox="0 0 880 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagrama técnico Rede Moinho: Gargalo Manual conectado por traço 36 graus até Produção Vigiada">
+                <line x1="258" y1="68" x2="314" y2="68" stroke="currentColor" stroke-width="1.6"/>
+                <line x1="314" y1="68" x2="342" y2="108" stroke="currentColor" stroke-width="1.6"/>
+                <line x1="342" y1="108" x2="368" y2="108" stroke="currentColor" stroke-width="1.6"/>
+
+                <line x1="538" y1="108" x2="574" y2="108" stroke="currentColor" stroke-width="1.6"/>
+                <line x1="574" y1="108" x2="602" y2="68" stroke="currentColor" stroke-width="1.6"/>
+                <line x1="602" y1="68" x2="646" y2="68" stroke="currentColor" stroke-width="1.6"/>
+
+                <line x1="328" y1="22" x2="328" y2="74" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.2" stroke-dasharray="3 3"/>
+                <line x1="328" y1="100" x2="328" y2="158" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.2" stroke-dasharray="3 3"/>
+
+                <rect x="44" y="38" width="214" height="60" stroke="currentColor" stroke-width="1.5"/>
+                <rect x="62" y="54" width="10" height="10" fill="#D95D39"/>
+                <text x="82" y="63" fill="currentColor" font-family="IBM Plex Mono, monospace" font-size="11">01. GARGALO MANUAL</text>
+                <text x="62" y="84" fill="currentColor" fill-opacity="0.72" font-family="Instrument Sans, sans-serif" font-size="12">Planilhas e conferência na mão</text>
+
+                <rect x="368" y="78" width="170" height="60" stroke="#D95D39" stroke-width="1.6"/>
+                <rect x="384" y="94" width="10" height="10" fill="#D95D39"/>
+                <rect x="396" y="106" width="10" height="10" fill="#D95D39"/>
+                <text x="414" y="103" fill="currentColor" font-family="IBM Plex Mono, monospace" font-size="11">02. ENGENHARIA</text>
+                <text x="414" y="124" fill="currentColor" fill-opacity="0.72" font-family="Instrument Sans, sans-serif" font-size="12">Banco, API e interface</text>
+
+                <rect x="646" y="38" width="190" height="60" stroke="#2E6F5E" stroke-width="1.6"/>
+                <rect x="664" y="54" width="10" height="10" fill="#2E6F5E"/>
+                <text x="684" y="63" fill="currentColor" font-family="IBM Plex Mono, monospace" font-size="11">03. FLUXO VIGIADO</text>
+                <text x="664" y="84" fill="currentColor" fill-opacity="0.72" font-family="Instrument Sans, sans-serif" font-size="12">Deploy, testes e alerta 24h</text>
+              </svg>
+              <p class="diagram-caption">
+                Linguagem técnica Rede Moinho (traço contínuo + conectores em 36°): cada etapa entra no ar com conferência de dados e monitoramento.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 · SERVIÇOS & FORMATOS (Superfície Linho #F3F0EA com ícones técnicos) -->
+    <section id="servicos" class="band band-subtle">
+      <div class="container">
+        <div class="section-head-stack">
+          <h2 class="section-title">O que construímos e como contratamos</h2>
+          <p class="prose">
+            Sem camada intermediária entre negócio e código. Quem projeta o banco e a API também desenha a tela e acompanha o servidor depois do lançamento.
+          </p>
+        </div>
+
+        <div class="ledger" role="list">
+          <div class="ledger-row" role="listitem">
+            <div class="ledger-head-cell">
+              <span class="ledger-icon-box tone-terracotta">
+                <svg class="tech-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <rect x="3" y="4" width="18" height="16" stroke="currentColor" stroke-width="1.75"/>
+                  <path d="M7 10l3 2.5L7 15M12 15h5" stroke="currentColor" stroke-width="1.75"/>
+                </svg>
+              </span>
+              <span class="ledger-idx">01</span>
+            </div>
+            <div class="ledger-title-cell">
+              <strong class="ledger-name">Software sob medida &amp; sistemas internos</strong>
+              <span class="mono-meta">LARAVEL 12 · NEXT.JS · REACT 19 · REACT NATIVE</span>
+            </div>
+            <span class="ledger-desc">Portais web, controle de acesso com QR Code, painéis administrativos, modo totem e consolidação de processos espalhados em sistema único.</span>
+          </div>
+
+          <div class="ledger-row" role="listitem">
+            <div class="ledger-head-cell">
+              <span class="ledger-icon-box tone-moss">
+                <svg class="tech-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M5 7h8l4 5-4 5H5V7z" stroke="currentColor" stroke-width="1.75"/>
+                  <rect x="8" y="10.5" width="3" height="3" fill="currentColor"/>
+                </svg>
+              </span>
+              <span class="ledger-idx">02</span>
+            </div>
+            <div class="ledger-title-cell">
+              <strong class="ledger-name">Automação operacional &amp; OCR/IA aplicada</strong>
+              <span class="mono-meta">PLAYWRIGHT · FASTAPI · TESSERACT · GEMINI</span>
+            </div>
+            <span class="ledger-desc">Roteirizadores de entregas, conferência de romaneios por foto no celular e robôs que integram sistemas legados sem API oficial.</span>
+          </div>
+
+          <div class="ledger-row" role="listitem">
+            <div class="ledger-head-cell">
+              <span class="ledger-icon-box tone-terracotta">
+                <svg class="tech-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <rect x="4" y="4" width="16" height="4" stroke="currentColor" stroke-width="1.75"/>
+                  <rect x="4" y="10" width="16" height="4" stroke="currentColor" stroke-width="1.75"/>
+                  <rect x="4" y="16" width="16" height="4" stroke="currentColor" stroke-width="1.75"/>
+                </svg>
+              </span>
+              <span class="ledger-idx">03</span>
+            </div>
+            <div class="ledger-title-cell">
+              <strong class="ledger-name">Engenharia de dados &amp; substituição de legado</strong>
+              <span class="mono-meta">DAGSTER · DBT · POSTGRESQL 17 · MYSQL</span>
+            </div>
+            <span class="ledger-desc">Pipelines em camadas (bronze, silver, gold) com contrato explícito para substituir ferramentas antigas mantendo compatibilidade com o BI.</span>
+          </div>
+
+          <div class="ledger-row" role="listitem">
+            <div class="ledger-head-cell">
+              <span class="ledger-icon-box tone-moss">
+                <svg class="tech-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.75"/>
+                  <path d="M12 8v4l3 2" stroke="currentColor" stroke-width="1.75"/>
+                </svg>
+              </span>
+              <span class="ledger-idx">04</span>
+            </div>
+            <div class="ledger-title-cell">
+              <strong class="ledger-name">Observabilidade &amp; sustentação em produção</strong>
+              <span class="mono-meta">LINUX · SYSTEMD · WEB PUSH · EVOLUTION API</span>
+            </div>
+            <span class="ledger-desc">Monitores dedicados que leem logs reais de jobs, verificam portas e certificados e avisam no WhatsApp antes do cliente ligar.</span>
+          </div>
+        </div>
+
+        <div class="commercial-split">
+          <div class="commercial-box">
+            <h3>Modelos de contratação PJ</h3>
+            <ul class="clean-list">
+              <li>
+                <strong>Alocação mensal contínua</strong>
+                <span>Dedicação mensal fixa no seu produto ou na operação de TI, evoluindo sistemas existentes com emissão de nota fiscal.</span>
+              </li>
+              <li>
+                <strong>Projeto de escopo fechado</strong>
+                <span>Escopo, cronograma e valor combinados antes de iniciar — da modelagem ao deploy em produção com documentação.</span>
+              </li>
+              <li>
+                <strong>Consultoria em dados &amp; gargalos</strong>
+                <span>Mapeamento onde a operação trava, reconciliação de bases divergentes e desenho do plano técnico executável.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="commercial-box">
+            <h3>Como cada projeto entra no ar</h3>
+            <ol class="steps-list">
+              <li>
+                <strong>01 · Diagnóstico direto</strong>
+                <span>Conversa sem custo pelo WhatsApp ou chamada para entender o gargalo e os sistemas já existentes.</span>
+              </li>
+              <li>
+                <strong>02 · Proposta por escrito</strong>
+                <span>Arquitetura recomendada, fases entregáveis, prazo realista e valor claro para decisão sem pressa.</span>
+              </li>
+              <li>
+                <strong>03 · Entrega com monitoramento</strong>
+                <span>Testes automatizados, homologação assistida e acompanhamento pós-lançamento para corrigir desvios reais.</span>
+              </li>
+            </ol>
+            <p class="ai-note">
+              <strong>Uso responsável de IA:</strong> ferramentas de IA aceleram código e verificações. Decisão arquitetural, testes e responsabilidade pela produção são integralmente humanos.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 · PROJETOS EM PRODUÇÃO (2 Vitrines com Moldura de Janela + Grade 2x2 Visual) -->
+    <section id="projetos" class="band">
+      <div class="container">
+        <div class="section-head-stack">
+          <span class="eyebrow">02 · PORTFÓLIO PJ EM PRODUÇÃO</span>
+          <h2 class="section-title">Seis sistemas reais em operação.</h2>
+          <p class="prose">
+            Capturas reais de sistemas construídos para clientes corporativos. Troque as telas direto nas vitrines ou abra o dossiê completo de qualquer case.
+          </p>
+        </div>
+
+        <div id="featuredProjects" class="featured-cases"></div>
+
+        <div class="cases-index-head">
+          <h3>Demais sistemas em produção</h3>
+          <span class="mono-meta">CASES 03 A 06 · PRINTS REAIS &amp; ARQUITETURA</span>
+        </div>
+        <div id="indexProjects" class="cases-grid-4"></div>
+      </div>
+    </section>
+
+    <!-- 05 · QUEM ESTÁ POR TRÁS (Quadrado 1:1 Garantido + Trajetória) -->
+    <section id="fundador" class="band band-subtle">
+      <div class="container">
+        <div class="founder-grid">
+          <div class="founder-photo-col">
+            <figure class="photo-frame">
+              <div class="photo-square">
+                <img src="assets/media/foto_italo.jpg" alt="Retrato de Ítalo Aurélio, fundador e engenheiro responsável pela Rede Moinho" />
+              </div>
+              <figcaption>
+                <strong>Ítalo Aurélio de Paula Vieira</strong>
+                <span class="mono-meta">Fundador · Engenheiro Full Stack · Cataguases, MG</span>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="founder-bio-col">
+            <h2 class="section-title">Quem está por trás da Rede Moinho</h2>
+            <p class="prose">
+              Antes de programar sistemas corporativos, trabalhei quatro anos como designer gráfico e diretor de arte em agências e produtos digitais. É dessa origem que vem a exigência de entregar interfaces limpas, que dispensam manual, ligadas a bancos de dados e servidores sólidos.
+            </p>
+            <p class="prose" style="margin-top: 14px;">
+              Hoje, através da <strong>Rede Moinho</strong>, atendo operações de logística, cultura, engenharia de dados e automação como parceiro técnico único — falando direto com quem decide e mantendo o sistema vigiado depois do lançamento.
+            </p>
+
+            <div class="credentials-grid">
+              <div class="cred-col">
+                <h3>Trajetória em campo</h3>
+                <div id="experienceList" class="cred-list"></div>
+              </div>
+              <div class="cred-col">
+                <h3>Formação &amp; certificações</h3>
+                <div id="educationList" class="cred-list"></div>
+              </div>
+            </div>
+
+            <div class="stack-ledger">
+              <h3>Stack utilizada em produção</h3>
+              <table class="stack-table">
+                <tbody>
+                  <tr>
+                    <th>Back-end &amp; APIs</th>
+                    <td><code>Laravel 12</code> · <code>PHP 8.2</code> · <code>Python</code> · <code>FastAPI</code> · <code>Node.js</code></td>
+                  </tr>
+                  <tr>
+                    <th>Front-end &amp; Mobile</th>
+                    <td><code>Next.js</code> · <code>React 19</code> · <code>TypeScript</code> · <code>React Native / Expo</code> · <code>Tailwind</code></td>
+                  </tr>
+                  <tr>
+                    <th>Dados, OCR &amp; IA</th>
+                    <td><code>Dagster</code> · <code>dbt</code> · <code>PostgreSQL 17</code> · <code>MySQL</code> · <code>Tesseract</code> · <code>Gemini API</code></td>
+                  </tr>
+                  <tr>
+                    <th>Infra &amp; Verificação</th>
+                    <td><code>Linux / systemd</code> · <code>Docker</code> · <code>AWS S3</code> · <code>GitHub Actions</code> · <code>Playwright</code> · <code>PHPUnit</code></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 · DÚVIDAS & DIAGNÓSTICO (5/12 + 7/12) -->
+    <section id="contato" class="band band-last">
+      <div class="container contact-grid">
+        <div class="faq-col">
+          <h2 class="section-title">Perguntas diretas antes de conversar</h2>
+          <div class="faq-list">
+            <details open>
+              <summary>A Rede Moinho emite nota fiscal?</summary>
+              <p>Sim. Todo projeto ou alocação mensal conta com contrato e emissão de nota fiscal como Pessoa Jurídica.</p>
+            </details>
+            <details>
+              <summary>Consegue assumir ou integrar um sistema que já existe?</summary>
+              <p>Sim. Grande parte dos projetos atuais envolve ler bancos antigos sem documentação, criar robôs de coleta onde não existe API ou substituir rotinas antigas sem parar o que está rodando.</p>
+            </details>
+            <details>
+              <summary>Assina acordo de confidencialidade (NDA)?</summary>
+              <p>Sim, antes de acessar dados operacionais ou repositórios internos quando o projeto exigir.</p>
+            </details>
+            <details>
+              <summary>E depois que o sistema vai para o ar?</summary>
+              <p>Podemos seguir em acompanhamento mensal contínuo com monitoramento ativo, ou entregar o repositório documentado para a equipe interna.</p>
+            </details>
+            <details>
+              <summary>Como funciona o atendimento à distância?</summary>
+              <p>Operação remota no fuso de Brasília, atendendo empresas de todo o Brasil — com reuniões presenciais sob demanda quando o projeto pedir.</p>
+            </details>
+          </div>
+
+          <div class="direct-channels">
+            <h3>Canais diretos</h3>
+            <ul>
+              <li>
+                <svg class="tech-icon icon-moss" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M5 18l1-4a7 7 0 113 3l-4 1z" stroke="currentColor" stroke-width="1.75"/>
+                </svg>
+                <a href="https://wa.me/5532998825125" target="_blank" rel="noopener">WhatsApp · (32) 99882-5125</a>
+              </li>
+              <li>
+                <svg class="tech-icon icon-terracotta" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <rect x="3" y="5" width="18" height="14" stroke="currentColor" stroke-width="1.75"/>
+                  <path d="M3 6l9 7 9-7" stroke="currentColor" stroke-width="1.75"/>
+                </svg>
+                <a href="mailto:italoaurelio0@gmail.com">italoaurelio0@gmail.com</a>
+              </li>
+              <li>
+                <svg class="tech-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <rect x="4" y="4" width="16" height="16" stroke="currentColor" stroke-width="1.75"/>
+                  <path d="M8 10v6M8 8v.5M12 16v-3.5a2 2 0 014 0V16" stroke="currentColor" stroke-width="1.75"/>
+                </svg>
+                <a href="https://www.linkedin.com/in/italoaurelio/" target="_blank" rel="noopener">LinkedIn · /in/italoaurelio</a>
+              </li>
+              <li>
+                <svg class="tech-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M9 17l-4-5 4-5M15 7l4 5-4 5" stroke="currentColor" stroke-width="1.75"/>
+                </svg>
+                <a href="https://github.com/italoaurelio" target="_blank" rel="noopener">GitHub · @italoaurelio</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="form-col">
+          <div class="form-panel">
+            <h3>Diagnóstico inicial do seu processo</h3>
+            <p class="form-intro">Preencha o resumo abaixo para abrir a conversa já com o contexto técnico estruturado no WhatsApp ou por e-mail.</p>
+
+            <form id="contactForm" novalidate>
+              <div class="field-group">
+                <label class="field-label" for="fName">Seu nome</label>
+                <input id="fName" name="name" type="text" autocomplete="name" required placeholder="Ex.: Mariana Souza" />
+                <span class="field-error" id="errName" aria-live="polite"></span>
+              </div>
+
+              <div class="field-group">
+                <label class="field-label" for="fCompany">Empresa ou operação</label>
+                <input id="fCompany" name="company" type="text" autocomplete="organization" required placeholder="Ex.: Transportadora Alfa" />
+                <span class="field-error" id="errCompany" aria-live="polite"></span>
+              </div>
+
+              <div class="field-group">
+                <label class="field-label" for="fScope">Frente principal</label>
+                <select id="fScope" name="scope">
+                  <option value="Sistema sob medida / portal interno">Sistema sob medida / portal interno</option>
+                  <option value="Automação operacional / OCR / coleta de ERP">Automação operacional / OCR / coleta de ERP</option>
+                  <option value="Engenharia de dados / migração de BI">Engenharia de dados / migração de BI</option>
+                  <option value="Observabilidade / monitoramento de serviços">Observabilidade / monitoramento de serviços</option>
+                  <option value="Alocação mensal PJ no time">Alocação mensal PJ no time</option>
+                </select>
+              </div>
+
+              <div class="field-group">
+                <label class="field-label" for="fNotes">O que trava hoje na operação?</label>
+                <textarea id="fNotes" name="notes" rows="4" required placeholder="Descreva em poucas linhas qual rotina manual, integração ou sistema precisa girar melhor."></textarea>
+                <span class="field-error" id="errNotes" aria-live="polite"></span>
+              </div>
+
+              <div class="form-actions">
+                <button class="btn btn-cta" type="submit">Conversar sobre seu processo</button>
+                <button id="emailBtn" class="btn btn-outline" type="button">Abrir no e-mail</button>
+                <button id="copyBriefBtn" class="btn btn-outline btn-mono" type="button">COPIAR RESUMO</button>
+              </div>
+              <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-windmill-bg" aria-hidden="true">
+      <svg class="footer-windmill-svg rm-only-light" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="540" height="540">
+        <defs>
+          <mask id="foot-l-rm-mask-rotor" maskUnits="userSpaceOnUse" x="0" y="0" width="320" height="320">
+            <rect x="0" y="0" width="320" height="320" fill="#FFFFFF"/>
+            <path id="foot-l-Mask-Hub-Halo" d="M 172.554 150.971 C 172.554 157.905 166.933 163.525 160.000 163.525 C 153.067 163.525 147.446 157.905 147.446 150.971 C 147.446 144.038 153.067 138.417 160.000 138.417 C 166.933 138.417 172.554 144.038 172.554 150.971 Z" fill="#000000"/>
+            <g id="foot-l-Mask-Rotor-Cutouts" class="rm-rotor-spin" style="transform-box: view-box; transform-origin: 160.000px 150.971px;">
+              <path id="foot-l-KO-1" d="M 156.068 148.115 L 180.824 114.041 L 188.687 119.754 L 163.932 153.828 Z" fill="#000000"/>
+              <path id="foot-l-KO-2" d="M 178.206 117.645 L 232.954 42.291 L 258.181 60.620 L 203.433 135.974 Z" fill="#000000"/>
+              <path id="foot-l-KO-3" d="M 162.856 147.040 L 196.930 171.795 L 191.217 179.658 L 157.144 154.903 Z" fill="#000000"/>
+              <path id="foot-l-KO-4" d="M 193.326 169.177 L 268.680 223.925 L 250.351 249.152 L 174.997 194.404 Z" fill="#000000"/>
+              <path id="foot-l-KO-5" d="M 163.932 153.828 L 139.176 187.901 L 131.313 182.188 L 156.068 148.115 Z" fill="#000000"/>
+              <path id="foot-l-KO-6" d="M 141.794 184.297 L 87.046 259.651 L 61.819 241.322 L 116.567 165.968 Z" fill="#000000"/>
+              <path id="foot-l-KO-7" d="M 157.144 154.903 L 123.070 130.147 L 128.783 122.284 L 162.856 147.040 Z" fill="#000000"/>
+              <path id="foot-l-KO-8" d="M 126.674 132.765 L 51.320 78.017 L 69.649 52.790 L 145.003 107.538 Z" fill="#000000"/>
+            </g>
+          </mask>
+        </defs>
+        <g id="foot-l-Logo-Rede-Moinho-Animated">
+          <g id="foot-l-Simbolo">
+            <g id="foot-l-Base-Com-Recorte" mask="url(#foot-l-rm-mask-rotor)">
+              <g id="foot-l-Torre-e-Base">
+                <g id="foot-l-Blocos-Mosaico">
+                  <path id="foot-l-Bloco-1" d="M 165.670 213.336 L 176.199 213.336 L 176.199 223.866 L 165.670 223.866 Z" fill="#D95D39"/>
+                  <path id="foot-l-Bloco-2" d="M 176.199 223.866 L 186.728 223.866 L 186.728 234.395 L 176.199 234.395 Z" fill="#D95D39"/>
+                  <path id="foot-l-Bloco-3" d="M 186.728 213.336 L 197.257 213.336 L 197.257 223.866 L 186.728 223.866 Z" fill="#D95D39"/>
+                  <path id="foot-l-Bloco-4" d="M 186.728 234.395 L 197.257 234.395 L 197.257 244.924 L 186.728 244.924 Z" fill="#D95D39"/>
+                </g>
+                <path id="foot-l-Porta" d="M 165.670 298.380 L 165.670 254.643 L 189.968 254.643 L 189.968 298.380 Z" fill="#18181B"/>
+                <path id="foot-l-Parede-1" d="M 100.874 298.380 L 111.404 174.459" fill="none" stroke="#18181B" stroke-width="3.24" stroke-linecap="round" stroke-linejoin="round"/>
+                <path id="foot-l-Parede-2" d="M 219.126 298.380 L 208.596 174.459" fill="none" stroke="#18181B" stroke-width="3.24" stroke-linecap="round" stroke-linejoin="round"/>
+                <path id="foot-l-Chao-e-Grama" d="M 70.907 298.380 L 127.602 298.380 L 125.173 279.752 L 134.892 289.471 L 140.561 267.602 L 146.231 290.281 L 154.735 282.181 L 155.950 298.380 L 249.093 298.380" fill="none" stroke="#18181B" stroke-width="3.24" stroke-linecap="round" stroke-linejoin="round"/>
+              </g>
+              <path id="foot-l-Telhado" d="M 153.520 107.234 L 154.816 106.068 L 156.112 105.161 L 157.408 104.513 L 158.704 104.124 L 160.000 103.995 L 161.296 104.124 L 162.592 104.513 L 163.888 105.161 L 165.184 106.068 L 166.480 107.234 L 213.456 165.550 L 214.752 167.190 L 215.724 168.709 L 216.372 170.106 L 216.696 171.382 L 216.696 172.536 L 216.372 173.568 L 215.724 174.480 L 214.752 175.269 L 213.456 175.937 L 211.836 176.484 L 206.977 176.484 L 113.023 176.484 L 108.164 176.484 L 106.544 175.937 L 105.248 175.269 L 104.276 174.480 L 103.628 173.568 L 103.304 172.536 L 103.304 171.382 L 103.628 170.106 L 104.276 168.709 L 105.248 167.190 L 106.544 165.550 Z" fill="#18181B"/>
+            </g>
+            <g id="foot-l-Pas-do-Moinho" class="rm-rotor-spin" style="transform-box: view-box; transform-origin: 160.000px 150.971px;">
+              <g id="foot-l-Pa-1">
+                <path id="foot-l-Grade-1" d="M 184.756 116.898 L 234.267 48.751 L 251.959 61.605 L 202.448 129.752 Z M 197.134 99.861 L 214.825 112.715 M 209.511 82.825 L 227.203 95.678 M 221.889 65.788 L 239.581 78.642" fill="none" stroke="#18181B" stroke-width="2.59" stroke-linecap="butt" stroke-linejoin="miter"/>
+                <path id="foot-l-Haste-1" d="M 164.761 144.419 L 234.743 48.096" fill="none" stroke="#18181B" stroke-width="3.89" stroke-linecap="round"/>
+              </g>
+              <g id="foot-l-Pa-2">
+                <path id="foot-l-Grade-2" d="M 194.073 175.727 L 262.220 225.238 L 249.366 242.930 L 181.219 193.419 Z M 211.110 188.105 L 198.256 205.796 M 228.147 200.482 L 215.293 218.174 M 245.183 212.860 L 232.329 230.552" fill="none" stroke="#18181B" stroke-width="2.59" stroke-linecap="butt" stroke-linejoin="miter"/>
+                <path id="foot-l-Haste-2" d="M 166.553 155.732 L 262.875 225.714" fill="none" stroke="#18181B" stroke-width="3.89" stroke-linecap="round"/>
+              </g>
+              <g id="foot-l-Pa-3">
+                <path id="foot-l-Grade-3" d="M 135.244 185.044 L 85.733 253.191 L 68.041 240.337 L 117.552 172.190 Z M 122.866 202.081 L 105.175 189.227 M 110.489 219.118 L 92.797 206.264 M 98.111 236.154 L 80.419 223.300" fill="none" stroke="#18181B" stroke-width="2.59" stroke-linecap="butt" stroke-linejoin="miter"/>
+                <path id="foot-l-Haste-3" d="M 155.239 157.524 L 85.257 253.846" fill="none" stroke="#18181B" stroke-width="3.89" stroke-linecap="round"/>
+              </g>
+              <g id="foot-l-Pa-4">
+                <path id="foot-l-Grade-4" d="M 125.927 126.215 L 57.780 76.704 L 70.634 59.012 L 138.781 108.524 Z M 108.890 113.838 L 121.744 96.146 M 91.853 101.460 L 104.707 83.768 M 74.817 89.082 L 87.671 71.390" fill="none" stroke="#18181B" stroke-width="2.59" stroke-linecap="butt" stroke-linejoin="miter"/>
+                <path id="foot-l-Haste-4" d="M 153.447 146.210 L 57.125 76.228" fill="none" stroke="#18181B" stroke-width="3.89" stroke-linecap="round"/>
+              </g>
+            </g>
+            <path id="foot-l-Cubo-Central" d="M 168.504 150.971 C 168.504 155.668 164.697 159.475 160.000 159.475 C 155.303 159.475 151.496 155.668 151.496 150.971 C 151.496 146.274 155.303 142.467 160.000 142.467 C 164.697 142.467 168.504 146.274 168.504 150.971 Z M 156.598 150.971 C 156.598 152.850 158.121 154.373 160.000 154.373 C 161.879 154.373 163.402 152.850 163.402 150.971 C 163.402 149.092 161.879 147.569 160.000 147.569 C 158.121 147.569 156.598 149.092 156.598 150.971 Z" fill="#D95D39" fill-rule="evenodd"/>
+          </g>
+        </g>
+      </svg>
+
+      <svg class="footer-windmill-svg rm-only-dark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="540" height="540">
+        <defs>
+          <mask id="foot-d-rm-mask-rotor" maskUnits="userSpaceOnUse" x="0" y="0" width="320" height="320">
+            <rect x="0" y="0" width="320" height="320" fill="#FFFFFF"/>
+            <path id="foot-d-Mask-Hub-Halo" d="M 172.554 150.971 C 172.554 157.905 166.933 163.525 160.000 163.525 C 153.067 163.525 147.446 157.905 147.446 150.971 C 147.446 144.038 153.067 138.417 160.000 138.417 C 166.933 138.417 172.554 144.038 172.554 150.971 Z" fill="#000000"/>
+            <g id="foot-d-Mask-Rotor-Cutouts" class="rm-rotor-spin" style="transform-box: view-box; transform-origin: 160.000px 150.971px;">
+              <path id="foot-d-KO-1" d="M 156.068 148.115 L 180.824 114.041 L 188.687 119.754 L 163.932 153.828 Z" fill="#000000"/>
+              <path id="foot-d-KO-2" d="M 178.206 117.645 L 232.954 42.291 L 258.181 60.620 L 203.433 135.974 Z" fill="#000000"/>
+              <path id="foot-d-KO-3" d="M 162.856 147.040 L 196.930 171.795 L 191.217 179.658 L 157.144 154.903 Z" fill="#000000"/>
+              <path id="foot-d-KO-4" d="M 193.326 169.177 L 268.680 223.925 L 250.351 249.152 L 174.997 194.404 Z" fill="#000000"/>
+              <path id="foot-d-KO-5" d="M 163.932 153.828 L 139.176 187.901 L 131.313 182.188 L 156.068 148.115 Z" fill="#000000"/>
+              <path id="foot-d-KO-6" d="M 141.794 184.297 L 87.046 259.651 L 61.819 241.322 L 116.567 165.968 Z" fill="#000000"/>
+              <path id="foot-d-KO-7" d="M 157.144 154.903 L 123.070 130.147 L 128.783 122.284 L 162.856 147.040 Z" fill="#000000"/>
+              <path id="foot-d-KO-8" d="M 126.674 132.765 L 51.320 78.017 L 69.649 52.790 L 145.003 107.538 Z" fill="#000000"/>
+            </g>
+          </mask>
+        </defs>
+        <g id="foot-d-Logo-Rede-Moinho-Animated">
+          <g id="foot-d-Simbolo">
+            <g id="foot-d-Base-Com-Recorte" mask="url(#foot-d-rm-mask-rotor)">
+              <g id="foot-d-Torre-e-Base">
+                <g id="foot-d-Blocos-Mosaico">
+                  <path id="foot-d-Bloco-1" d="M 165.670 213.336 L 176.199 213.336 L 176.199 223.866 L 165.670 223.866 Z" fill="#D95D39"/>
+                  <path id="foot-d-Bloco-2" d="M 176.199 223.866 L 186.728 223.866 L 186.728 234.395 L 176.199 234.395 Z" fill="#D95D39"/>
+                  <path id="foot-d-Bloco-3" d="M 186.728 213.336 L 197.257 213.336 L 197.257 223.866 L 186.728 223.866 Z" fill="#D95D39"/>
+                  <path id="foot-d-Bloco-4" d="M 186.728 234.395 L 197.257 234.395 L 197.257 244.924 L 186.728 244.924 Z" fill="#D95D39"/>
+                </g>
+                <path id="foot-d-Porta" d="M 165.670 298.380 L 165.670 254.643 L 189.968 254.643 L 189.968 298.380 Z" fill="#F4F4F5"/>
+                <path id="foot-d-Parede-1" d="M 100.874 298.380 L 111.404 174.459" fill="none" stroke="#F4F4F5" stroke-width="3.24" stroke-linecap="round" stroke-linejoin="round"/>
+                <path id="foot-d-Parede-2" d="M 219.126 298.380 L 208.596 174.459" fill="none" stroke="#F4F4F5" stroke-width="3.24" stroke-linecap="round" stroke-linejoin="round"/>
+                <path id="foot-d-Chao-e-Grama" d="M 70.907 298.380 L 127.602 298.380 L 125.173 279.752 L 134.892 289.471 L 140.561 267.602 L 146.231 290.281 L 154.735 282.181 L 155.950 298.380 L 249.093 298.380" fill="none" stroke="#F4F4F5" stroke-width="3.24" stroke-linecap="round" stroke-linejoin="round"/>
+              </g>
+              <path id="foot-d-Telhado" d="M 153.520 107.234 L 154.816 106.068 L 156.112 105.161 L 157.408 104.513 L 158.704 104.124 L 160.000 103.995 L 161.296 104.124 L 162.592 104.513 L 163.888 105.161 L 165.184 106.068 L 166.480 107.234 L 213.456 165.550 L 214.752 167.190 L 215.724 168.709 L 216.372 170.106 L 216.696 171.382 L 216.696 172.536 L 216.372 173.568 L 215.724 174.480 L 214.752 175.269 L 213.456 175.937 L 211.836 176.484 L 206.977 176.484 L 113.023 176.484 L 108.164 176.484 L 106.544 175.937 L 105.248 175.269 L 104.276 174.480 L 103.628 173.568 L 103.304 172.536 L 103.304 171.382 L 103.628 170.106 L 104.276 168.709 L 105.248 167.190 L 106.544 165.550 Z" fill="#F4F4F5"/>
+            </g>
+            <g id="foot-d-Pas-do-Moinho" class="rm-rotor-spin" style="transform-box: view-box; transform-origin: 160.000px 150.971px;">
+              <g id="foot-d-Pa-1">
+                <path id="foot-d-Grade-1" d="M 184.756 116.898 L 234.267 48.751 L 251.959 61.605 L 202.448 129.752 Z M 197.134 99.861 L 214.825 112.715 M 209.511 82.825 L 227.203 95.678 M 221.889 65.788 L 239.581 78.642" fill="none" stroke="#F4F4F5" stroke-width="2.59" stroke-linecap="butt" stroke-linejoin="miter"/>
+                <path id="foot-d-Haste-1" d="M 164.761 144.419 L 234.743 48.096" fill="none" stroke="#F4F4F5" stroke-width="3.89" stroke-linecap="round"/>
+              </g>
+              <g id="foot-d-Pa-2">
+                <path id="foot-d-Grade-2" d="M 194.073 175.727 L 262.220 225.238 L 249.366 242.930 L 181.219 193.419 Z M 211.110 188.105 L 198.256 205.796 M 228.147 200.482 L 215.293 218.174 M 245.183 212.860 L 232.329 230.552" fill="none" stroke="#F4F4F5" stroke-width="2.59" stroke-linecap="butt" stroke-linejoin="miter"/>
+                <path id="foot-d-Haste-2" d="M 166.553 155.732 L 262.875 225.714" fill="none" stroke="#F4F4F5" stroke-width="3.89" stroke-linecap="round"/>
+              </g>
+              <g id="foot-d-Pa-3">
+                <path id="foot-d-Grade-3" d="M 135.244 185.044 L 85.733 253.191 L 68.041 240.337 L 117.552 172.190 Z M 122.866 202.081 L 105.175 189.227 M 110.489 219.118 L 92.797 206.264 M 98.111 236.154 L 80.419 223.300" fill="none" stroke="#F4F4F5" stroke-width="2.59" stroke-linecap="butt" stroke-linejoin="miter"/>
+                <path id="foot-d-Haste-3" d="M 155.239 157.524 L 85.257 253.846" fill="none" stroke="#F4F4F5" stroke-width="3.89" stroke-linecap="round"/>
+              </g>
+              <g id="foot-d-Pa-4">
+                <path id="foot-d-Grade-4" d="M 125.927 126.215 L 57.780 76.704 L 70.634 59.012 L 138.781 108.524 Z M 108.890 113.838 L 121.744 96.146 M 91.853 101.460 L 104.707 83.768 M 74.817 89.082 L 87.671 71.390" fill="none" stroke="#F4F4F5" stroke-width="2.59" stroke-linecap="butt" stroke-linejoin="miter"/>
+                <path id="foot-d-Haste-4" d="M 153.447 146.210 L 57.125 76.228" fill="none" stroke="#F4F4F5" stroke-width="3.89" stroke-linecap="round"/>
+              </g>
+            </g>
+            <path id="foot-d-Cubo-Central" d="M 168.504 150.971 C 168.504 155.668 164.697 159.475 160.000 159.475 C 155.303 159.475 151.496 155.668 151.496 150.971 C 151.496 146.274 155.303 142.467 160.000 142.467 C 164.697 142.467 168.504 146.274 168.504 150.971 Z M 156.598 150.971 C 156.598 152.850 158.121 154.373 160.000 154.373 C 161.879 154.373 163.402 152.850 163.402 150.971 C 163.402 149.092 161.879 147.569 160.000 147.569 C 158.121 147.569 156.598 149.092 156.598 150.971 Z" fill="#D95D39" fill-rule="evenodd"/>
+          </g>
+        </g>
+      </svg>
+    </div>
+
+    <div class="container footer-shell">
+      <div class="footer-top-grid">
+        <div class="footer-manifesto">
+          <p class="footer-statement">Engenharia próxima para destravar sua operação.</p>
+          <p class="footer-sub">Software sob medida, dados e automação com operação acompanhada em produção. Atendimento remoto PJ para todo o Brasil a partir de Cataguases, MG.</p>
+          <a class="btn btn-cta" href="#contato">Conversar sobre seu processo</a>
+        </div>
+
+        <div class="footer-col">
+          <h3>Navegação</h3>
+          <ul class="footer-col-list">
+            <li><a href="#marca">A Marca Rede Moinho</a></li>
+            <li><a href="#servicos">Serviços &amp; Formatos PJ</a></li>
+            <li><a href="#projetos">6 Cases em Produção</a></li>
+            <li><a href="#fundador">Quem está por trás</a></li>
+            <li><a href="#contato">Perguntas &amp; Diagnóstico</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Canais diretos</h3>
+          <ul class="footer-col-list">
+            <li><a href="https://wa.me/5532998825125" target="_blank" rel="noopener">WhatsApp · (32) 99882-5125</a></li>
+            <li><a href="mailto:italoaurelio0@gmail.com">italoaurelio0@gmail.com</a></li>
+            <li><a href="https://www.linkedin.com/in/italoaurelio/" target="_blank" rel="noopener">LinkedIn · /in/italoaurelio</a></li>
+            <li><a href="https://github.com/italoaurelio" target="_blank" rel="noopener">GitHub · @italoaurelio</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-monument" aria-hidden="true">
+        <span class="footer-monument-top">REDE</span>
+        <span class="footer-monument-bottom">MOINHO</span>
+      </div>
+
+      <div class="footer-bottom">
+        <span class="mono-meta">© 2026 REDE MOINHO · CATAGUASES, MG</span>
+        <a class="mono-link" href="#topo">VOLTAR AO TOPO ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL DE DOSSIÊ DO CASE -->
+  <div id="caseModal" class="case-modal" aria-hidden="true">
+    <div class="case-modal-backdrop" id="modalBackdrop"></div>
+    <div class="case-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="case-dialog-head">
+        <div>
+          <span class="mono-meta" id="modalMeta"></span>
+          <h2 id="modalTitle"></h2>
+        </div>
+        <button id="closeModalBtn" class="btn btn-outline btn-mono" type="button" aria-label="Fechar dossiê">FECHAR [ESC]</button>
+      </div>
+
+      <div class="case-dialog-body">
+        <p class="modal-tagline" id="modalTagline"></p>
+        <div id="modalImpact" class="modal-impact"></div>
+
+        <div id="modalGallery" class="modal-gallery">
+          <div class="gallery-stage">
+            <img id="galleryImg" src="" alt="" />
+            <div id="gallerySchematic" class="schematic-box" hidden></div>
+          </div>
+          <div class="gallery-bar">
+            <span id="galleryCaption" class="mono-meta"></span>
+            <div class="gallery-nav" id="galleryControls">
+              <button id="prevShotBtn" class="btn btn-outline btn-mono btn-xs" type="button">ANTERIOR</button>
+              <span id="galleryCounter" class="mono-meta"></span>
+              <button id="nextShotBtn" class="btn btn-outline btn-mono btn-xs" type="button">PRÓXIMO</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="modal-columns">
+          <div class="modal-text-block">
+            <h3>O problema encontrado</h3>
+            <p id="modalProblem"></p>
+            <h3>O que foi construído</h3>
+            <p id="modalOverview"></p>
+            <h3>Entregas e regras técnicas</h3>
+            <ul id="modalHighlights"></ul>
+          </div>
+          <aside class="modal-side">
+            <div class="modal-backstage">
+              <span class="eyebrow">BASTIDORES EM PRODUÇÃO</span>
+              <h4 id="modalBackstageTitle"></h4>
+              <p id="modalBackstageText"></p>
+            </div>
+            <div class="modal-stack">
+              <h3>Stack envolvida</h3>
+              <p id="modalStackList" class="mono-meta"></p>
+            </div>
+            <div id="modalLiveWrap" class="modal-live" hidden>
+              <a id="modalLiveLink" class="btn btn-cta" href="#" target="_blank" rel="noopener">Abrir projeto ao vivo</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="data/projects.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
